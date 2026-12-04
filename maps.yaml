@@ -1,0 +1,29 @@
+maps:
+  ceramics:
+    axis: symbolic
+    description: Ceramic form, motif, repetition, symmetry and continuity constraints.
+    source_status: conceptual_user_map
+    source_image: sources/switzerland-data-map.png
+  core_ciaas:
+    axis: grammar
+    description: Shared P1-P8 primitives and their proposed composition rules.
+    source_status: conceptual_user_map
+    source_image: sources/core-ciaas-map.png
+  linguistic:
+    axis: linguistic
+    description: Three separate subcorpora—Navajo, Shang oracle bones and Mihai Vinereanu etymology—using one shared evidence schema without asserting linguistic kinship.
+    source_status: conceptual_user_maps_require_domain_expert_review
+    source_images:
+      - sources/linguistic-map.jpeg
+      - sources/navajo-map.png
+  slow_food:
+    axis: procedural
+    description: Ingredients, actions, recipes, seasons, community and regeneration.
+    source_status: conceptual_user_map
+    source_image: sources/slow-food-map.png
+  cosmic:
+    axis: spatial_temporal
+    description: Constellation topology, calendar cycles, transition and navigation.
+    source_status: conceptual_user_map
+    source_image: sources/cosmic-map.png
+

@@ -1,0 +1,23 @@
+triad_id,concept,graph,glyph_class,secondary_source_url,secondary_attestation_status,primary_catalog_status,origin_boundary,verification_date
+LG-01,sun,日,pictogram_sun,https://en.wiktionary.org/wiki/%E6%97%A5,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-02,moon,月,pictogram_crescent_moon,https://en.wiktionary.org/wiki/%E6%9C%88,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-03,star,星,phono_semantic_from_ancient_star_graph_and_生,https://en.wiktionary.org/wiki/%E6%98%9F,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only; modern structure is not a simple pictogram",2026-12-03
+LG-04,sky,天,anthropomorphic_graph_with_emphasized_upper_part,https://en.wiktionary.org/wiki/%E5%A4%A9,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-05,rain,雨,pictogram_rainfall,https://en.wiktionary.org/wiki/%E9%9B%A8,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-06,water,水,pictogram_flowing_water,https://en.wiktionary.org/wiki/%E6%B0%B4,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-07,fire,火,pictogram_flames,https://en.wiktionary.org/wiki/%E7%81%AB,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-08,mountain,山,pictogram_mountain_peaks,https://en.wiktionary.org/wiki/%E5%B1%B1,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-09,river,川,pictogram_watercourse,https://en.wiktionary.org/wiki/%E5%B7%9D,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-10,earth or soil,土,graphic_representation_of_earth_or_mound,https://en.wiktionary.org/wiki/%E5%9C%9F,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-11,tree or wood,木,pictogram_tree,https://en.wiktionary.org/wiki/%E6%9C%A8,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-12,dog,犬,pictogram_dog,https://en.wiktionary.org/wiki/%E7%8A%AC,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-13,horse,馬,pictogram_horse,https://en.wiktionary.org/wiki/%E9%A6%AC,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-14,cattle or cow,牛,pictogram_bovine_head_or_horns,https://en.wiktionary.org/wiki/%E7%89%9B,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-15,sheep,羊,pictogram_horned_caprine_head,https://en.wiktionary.org/wiki/%E7%BE%8A,oracle_bone_form_shown,primary_catalog_id_pending,"Chinese 羊 has a broader sheep/goat range than Romanian oaie",2026-12-03
+LG-16,bird,鳥,pictogram_bird,https://en.wiktionary.org/wiki/%E9%B3%A5,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-17,fish,魚,pictogram_fish,https://en.wiktionary.org/wiki/%E9%AD%9A,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-18,person or human,人,pictogram_human_figure,https://en.wiktionary.org/wiki/%E4%BA%BA,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-19,hand,手,pictogram_hand,https://en.wiktionary.org/wiki/%E6%89%8B,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-20,eye,目,pictogram_eye,https://en.wiktionary.org/wiki/%E7%9B%AE,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03
+LG-21,mouth,口,pictogram_or_outline_mouth_opening,https://en.wiktionary.org/wiki/%E5%8F%A3,oracle_bone_form_shown,primary_catalog_id_pending,"interpretation should be checked against a specialist paleographic source",2026-12-03
+LG-22,heart,心,pictogram_heart,https://en.wiktionary.org/wiki/%E5%BF%83,oracle_bone_form_shown,primary_catalog_id_pending,"internal Chinese graphic history only",2026-12-03

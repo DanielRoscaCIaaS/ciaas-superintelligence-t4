@@ -1,0 +1,12 @@
+model_name: facebook/opt-125m
+project_name: "CIaaS Superintelligence — Civilizational Infrastructure as a Service for Superintelligence Future"
+output_dir: outputs
+seed: 42
+max_length: 64
+train_epochs: 1
+learning_rate: 0.0002
+batch_size: 2
+gradient_accumulation_steps: 2
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05

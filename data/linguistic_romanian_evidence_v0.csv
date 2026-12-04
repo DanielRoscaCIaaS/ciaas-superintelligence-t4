@@ -1,0 +1,23 @@
+triad_id,concept,romanian_lexeme,academic_source,academic_url,academic_headword,academic_etymology,academic_status,vinereanu_edition,vinereanu_volume,vinereanu_page,vinereanu_status,verification_date
+LG-01,sun,soare,DA_DLR_via_CLRE,https://clre.solirom.ro/,soare,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-02,moon,lună,DA_DLR_via_CLRE,https://clre.solirom.ro/,lună,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-03,star,stea,DA_DLR_via_CLRE,https://clre.solirom.ro/,stea,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-04,sky,cer,DELR,https://delr.lingv.ro/?searchTerm=cer&includeVariants=true,CER1,"Latin caelum; pan-Romance; REW 1466",verified_academy_entry,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-05,rain,ploaie,DA_DLR_via_CLRE,https://clre.solirom.ro/,ploaie,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-06,water,apă,DELR,https://delr.lingv.ro/?searchTerm=ap%C4%83&includeVariants=true,ÁPĂ,"Latin aqua; pan-Romance; REW 570",verified_academy_entry,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-07,fire,foc,DA_DLR_via_CLRE,https://clre.solirom.ro/,foc,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-08,mountain,munte,DA_DLR_via_CLRE,https://clre.solirom.ro/,munte,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-09,river,râu,DA_DLR_via_CLRE,https://clre.solirom.ro/,râu,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-10,earth or soil,pământ,DA_DLR_via_CLRE,https://clre.solirom.ro/,pământ,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-11,tree or wood,arbore,DELR,https://delr.lingv.ro/?searchTerm=arbore&includeVariants=true,ÁRBORE,"Latin arbor -em",verified_academy_entry,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-12,dog,câine,DELR,https://delr.lingv.ro/?searchTerm=c%C3%A2ine&includeVariants=true,CẤINE,"Latin canis; REW 1592",verified_academy_entry,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-13,horse,cal,DELR,https://delr.lingv.ro/?searchTerm=cal&includeVariants=true,CAL,"Latin caballus; pan-Romance; REW 1440",verified_academy_entry,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-14,cattle or cow,vită,DA_DLR_via_CLRE,https://clre.solirom.ro/,vită,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-15,sheep,oaie,DA_DLR_via_CLRE,https://clre.solirom.ro/,oaie,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-16,bird,pasăre,DA_DLR_via_CLRE,https://clre.solirom.ro/,pasăre,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-17,fish,pește,DA_DLR_via_CLRE,https://clre.solirom.ro/,pește,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-18,person or human,om,DA_DLR_via_CLRE,https://clre.solirom.ro/,om,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-19,hand,mână,DA_DLR_via_CLRE,https://clre.solirom.ro/,mână,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-20,eye,ochi,DA_DLR_via_CLRE,https://clre.solirom.ro/,ochi,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",II_J-Z,,exact_page_required,2026-12-03
+LG-21,mouth,gură,DA_DLR_via_CLRE,https://clre.solirom.ro/,gură,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03
+LG-22,heart,inimă,DA_DLR_via_CLRE,https://clre.solirom.ro/,inimă,,clre_entry_lookup_pending,"2nd revised and expanded; Uranus; 2023",I_A-I,,exact_page_required,2026-12-03

@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-03",
+  "runtime": "Google Colab",
+  "gpu": "Tesla T4",
+  "model": "facebook/opt-125m",
+  "seeds": [42, 137, 314, 2025, 8675309],
+  "epochs_per_arm": 3,
+  "order": ["ceramic_22x22", "slow_food_22", "linguistic_triads_22"],
+  "arms": ["baseline_flat", "ciaas_dsl"],
+  "claim_boundary": "Multi-seed internal evidence only. Independent public replication and primary-source release gates remain required."
+}

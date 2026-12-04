@@ -1,0 +1,23 @@
+triad_id,concept,navajo_lexeme,source_title,source_url,lookup_direction,source_gloss,verification_date,verification_status,notes
+LG-01,sun,jóhonaa'éí,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"sun bearer; sun; watch; clock",2026-12-03,verified,"Direct headword with the standalone gloss sun"
+LG-02,moon,tł'éhonaa'éí,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,moon,2026-12-03,verified,"The dictionary also returns 'ooljéé'; retained the culturally paired celestial term"
+LG-03,star,sǫ',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,stars,2026-12-03,verified,"Direct celestial result isolated from substring noise"
+LG-04,sky,yá'ąąsh,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"heaven; celestial space; region beyond the sky",2026-12-03,verified,"Chosen over homographic yá"
+LG-05,rain,níłtsą́,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"rain; shower",2026-12-03,verified,
+LG-06,water,tó,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,water,2026-12-03,verified,
+LG-07,fire,ko',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,fire,2026-12-03,verified,
+LG-08,mountain,dził,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,mountain,2026-12-03,verified,
+LG-09,river,tooh nílíní,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,river,2026-12-03,verified,
+LG-10,earth or soil,nahasdzáán,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"the earth; Earth Surface; World",2026-12-03,verified,
+LG-11,tree or wood,tsin 'ii'áii,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,a tree,2026-12-03,verified,"Chosen over tsin: wood/tree timber"
+LG-12,dog,łééchąą'í,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,dog,2026-12-03,verified,
+LG-13,horse,łįį',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"pet; livestock; horse",2026-12-03,verified,
+LG-14,cattle or cow,béégashii,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"cow; cattle",2026-12-03,verified,
+LG-15,sheep,dibé,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,sheep,2026-12-03,verified,
+LG-16,bird,tsídii,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,bird,2026-12-03,verified,
+LG-17,fish,łóó',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,fish,2026-12-03,verified,
+LG-18,person or human,Diné,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,Navajo_to_English,"Diné in person/people expressions; t'áá Diné: Navajo(s)",2026-12-03,verified_contextual,"Culturally specific autonym; not asserted as a context-free universal synonym"
+LG-19,hand,'ala',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,hands,2026-12-03,verified_plural,"Body-part morphology requires specialist review"
+LG-20,eye,'anáá',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"eye; seed",2026-12-03,verified,"Polysemy retained"
+LG-21,mouth,'azéé',Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,mouth,2026-12-03,verified,
+LG-22,heart,'ajéí,Diné Bizaad — Navajo Dictionary,https://navajo-dictionary.com/,English_to_Navajo,"pleural organs; heart",2026-12-03,verified,"The search also returns 'ajéídíshjool: heart; morphology requires specialist review"

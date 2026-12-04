@@ -1,2 +1,121 @@
-# ciaas-superintelligence-t4
-Five-seed exploratory T4 ablation: ceramic, Slow Food and linguistic CIaaS layers.
+# CIaaS T4 Transfer Benchmark
+
+## Successive controlled ablation
+
+The minimal loop runs the same paired comparison successively across the ceramic, Slow Food and linguistic layers:
+
+```bash
+python run_successive_ablation.py --smoke
+python run_successive_ablation.py
+```
+
+Each layer restarts both arms from the same pretrained checkpoint and seed, equalizes token exposure pair by pair and records energy plus held-out loss. The smoke command validates the pipeline only. A single run, even if favorable, is not independent replication and cannot substantiate the published 96% figure.
+
+Official experiment name: **CIaaS Superintelligence — Civilizational
+Infrastructure as a Service for Superintelligence Future**.
+
+> The ceramic pilot is balanced at 22 Cucuteni and 22 Yangshao records, with
+> identical 16/3/3 splits. Visual annotations remain provisional pending
+> archaeological expert review.
+
+This benchmark tests a precise question: does a QLoRA adapter that starts with
+ceramic structural primitives adapt to later CIaaS maps with better loss and/or
+lower measured energy than independent adapters trained from the same OPT-125m
+checkpoint?
+
+## The map path
+
+`ceramics → core CIaaS → language (Navajo + Oracle Bones + Vinereanu) → Slow Food → cosmic`
+
+The order is explicit and editable in `config.yaml`. `maps.yaml` is the registry
+for adding further CIaaS maps without changing the experimental design.
+
+## Experimental arms
+
+1. **Baseline independent** — a fresh OPT-125m + QLoRA adapter for every map.
+2. **CIaaS curriculum** — one adapter trained cumulatively, beginning with
+   ceramics and continuing through every map.
+
+Both arms use the same model, quantization, LoRA configuration, map data,
+epochs, batch size and seed. CodeCarbon records total tracked system energy for
+each map. The benchmark reports loss, perplexity, steps, elapsed time and Wh.
+
+The included `data/ciaas_maps_v0.jsonl` is a structured transcription of the
+user-supplied conceptual maps. It verifies the pipeline only and **cannot support
+efficiency, linguistic, cultural, archaeological or AGI claims**. Study mode
+requires every row to be independently sourced and marked `open_verified`.
+
+## Slow Food 22 — Romania–China–USA v2
+
+- Active registry: `data/slow_food_pairs_22_ro_cn_us_v2.csv`
+- Evidence register: `data/slow_food_evidence_ro_cn_us_v2.csv`
+- Neutral paired arm: `data/slow_food_baseline_22_v2.jsonl`
+- CIaaS paired arm: `data/slow_food_ciaas_22_v2.jsonl`
+- Deterministic builder: `tools/build_slow_food_paired_dataset.ps1`
+- Fixed composition: 14 Romania–China comparisons and 8 Romania–USA comparisons
+- Fixed split per arm: 16 train / 3 evaluation / 3 held-out test
+
+The earlier international Slow Food registry is archived research history and
+is not an active benchmark input. Current Slow Food records retain provisional
+source status until the final provenance, rights and leakage audit is complete.
+
+## Run on Google Colab T4
+
+The simplest route is to open `CIaaS_T4_Colab.ipynb`, select **T4 GPU**, and
+upload `ciaas-t4-benchmark.zip` when prompted. T4 availability is subject to
+Colab capacity and account limits; do not silently substitute another GPU in a
+controlled comparison.
+
+For a manual run:
+
+1. Create a Colab runtime and select **T4 GPU**.
+2. Upload this directory or clone its public repository.
+3. Run:
+
+```bash
+pip install -r requirements.txt
+python run_benchmark.py --mode smoke --data data/ciaas_maps_v0.jsonl
+```
+
+For the paired, token-equalized ceramic pilot:
+
+```bash
+python paired_ceramic_benchmark.py
+```
+
+For the scoped Slow Food 22 paired pilot (pipeline mode until final provenance
+status becomes `open_verified`):
+
+```bash
+python paired_slow_food_benchmark.py --allow-provisional
+```
+
+The paired script tokenizes both representations with the OPT-125m tokenizer
+and truncates every baseline/CIaaS pair to the same usable token length. It
+writes `token_equalization_audit.csv` before training.
+
+For a real study, replace the smoke corpus with a versioned JSONL file backed by
+open, licensed sources and run:
+
+```bash
+python run_benchmark.py --mode study --data data/ciaas_open_v1.jsonl
+```
+
+Each JSONL row must contain `map`, `split`, `text`, `evidence_status` and source
+metadata. Every map needs train and evaluation rows. Do not mix near-duplicate
+artifacts or descriptions between splits. Source, license and claim status remain
+mandatory metadata; diplomatic outreach is outside benchmark scope.
+
+## What would count as evidence
+
+Do not compare raw Wh alone. A curriculum advantage exists only if it reaches
+comparable or better held-out performance with less energy, fewer examples or
+fewer optimization steps. Run at least five seeds, publish all runs (including
+failures), and report mean, standard deviation, GPU energy and total tracked
+system energy separately.
+
+This scaffold currently measures CodeCarbon total energy. For a public study,
+also capture GPU-only energy from NVML and freeze the Colab image/package
+versions. An independent third party must rerun the released protocol before the
+result may be called independently replicated.
+
