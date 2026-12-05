@@ -1,0 +1,4 @@
+comparison,n_seeds,joint_success_rate,energy_saving_percent_mean,energy_saving_percent_sd,energy_saving_percent_ci95_low,energy_saving_percent_ci95_high,test_loss_improvement_mean,test_loss_improvement_sd,test_loss_improvement_ci95_low,test_loss_improvement_ci95_high
+ciaas_dsl_vs_baseline_flat,5,1.0,22.786145,19.806835,-1.803347,47.375636,1.135245,0.006614,1.127034,1.143457
+ciaas_dsl_vs_scrambled_prior,5,0.4,6.129957,17.124625,-15.129665,27.389578,0.108285,0.002703,0.104929,0.111642
+

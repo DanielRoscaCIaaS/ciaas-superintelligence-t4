@@ -1,5 +1,15 @@
 # CIaaS T4 Transfer Benchmark
 
+## Test 2 — Star Maps (22 records, five seeds)
+
+The Star Maps ablation compares exact post-tokenization length-matched `baseline_flat`, `ciaas_dsl`, and `scrambled_prior` arms on a Tesla T4. It reports energy in both Wh and kWh and includes steps-to-target curves. The structured arm improved test loss against both controls; the energy confidence intervals crossed zero, so this exploratory run does **not** establish an energy-saving claim.
+
+- Method and interpretation: [BLOG_STAR_MAPS_TEST_2_EN.md](BLOG_STAR_MAPS_TEST_2_EN.md)
+- Aggregate measurements: [outputs/star_maps_test_2/aggregate_statistics.csv](outputs/star_maps_test_2/aggregate_statistics.csv)
+- Paired contrasts: [outputs/star_maps_test_2/paired_contrasts_summary.csv](outputs/star_maps_test_2/paired_contrasts_summary.csv)
+- Rebuild the 22-record source-tracked corpus: `python build_star_maps_dataset.py`
+- Run all five seeds: `python run_star_maps_multiseed.py`
+
 ## Successive controlled ablation
 
 The minimal loop runs the same paired comparison successively across the ceramic, Slow Food and linguistic layers:

@@ -1,0 +1,5 @@
+arm,n_seeds,energy_kwh_total_mean,energy_kwh_total_sd,energy_kwh_total_ci95_low,energy_kwh_total_ci95_high,energy_wh_total_mean,energy_wh_total_sd,energy_wh_total_ci95_low,energy_wh_total_ci95_high,test_loss_mean,test_loss_sd,test_loss_ci95_low,test_loss_ci95_high
+baseline_flat,5,0.000019753,0.000004904,0.000013665,0.000025841,0.019753,0.004904,0.013665,0.025841,5.400704,0.037007,5.354760,5.446647
+ciaas_dsl,5,0.000014509,0.000001102,0.000013141,0.000015876,0.014509,0.001102,0.013141,0.015876,4.265458,0.036675,4.219927,4.310989
+scrambled_prior,5,0.000015766,0.000002290,0.000012923,0.000018608,0.015766,0.002290,0.012923,0.018608,4.373744,0.035901,4.329173,4.418314
+
