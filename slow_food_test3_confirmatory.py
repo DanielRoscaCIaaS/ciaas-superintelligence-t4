@@ -54,11 +54,17 @@ def run(arm,rows,tok,c,out,seed,order,max_steps,eval_steps):
  curve=pd.DataFrame(cb.rows);curve.to_csv(rd/'validation_energy_curve.csv',index=False);pd.DataFrame(meter.samples,columns=['perf_counter','power_w','cumulative_wh']).to_csv(rd/'nvml_10hz.csv',index=False);hit=curve[curve.eval_loss<=TARGET].head(1)
  meta={'seed':seed,'order':order,'arm':arm,'target_eval_loss':TARGET,'reached_target':not hit.empty,'steps_to_target':None if hit.empty else int(hit.step.iloc[0]),'energy_to_target_wh':None if hit.empty else float(hit.nvml_energy_wh.iloc[0]),'test_loss':float(test['test_loss']),'train_steps':res.global_step,'elapsed_seconds':time.perf_counter()-start,'nvml_energy_wh_total':total,'codecarbon_energy_kwh':kwh,'measurement_sufficient':total>=3.,**hardware()};(rd/'run_metadata.json').write_text(json.dumps(meta,indent=2,default=str)+'\n',encoding='utf-8');del tr,m;torch.cuda.empty_cache();return meta
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--shard',type=int,choices=[0,1,2],required=True);ap.add_argument('--max-steps',type=int,default=1000);ap.add_argument('--eval-steps',type=int,default=25);ap.add_argument('--config',type=Path,default=ROOT/'config.yaml');z=ap.parse_args();c=yaml.safe_load(z.config.read_text(encoding='utf-8'));tok=AutoTokenizer.from_pretrained(c['model_name']);tok.pad_token=tok.eos_token;raw=[load(a) for a in ARMS];eq,audit=equalize(raw,tok,c['max_length']);out=ROOT/'outputs'/f'slow_food_test3_shard_{z.shard}';out.mkdir(parents=True,exist_ok=True);audit.to_csv(out/'token_equalization_audit.csv',index=False);plan=[]
+ ap=argparse.ArgumentParser();ap.add_argument('--shard',type=int,choices=[0,1,2],required=True);ap.add_argument('--max-steps',type=int,default=1000);ap.add_argument('--eval-steps',type=int,default=25);ap.add_argument('--config',type=Path,default=ROOT/'config.yaml');ap.add_argument('--output-root',type=Path,default=ROOT/'outputs',help='Use a persistent path such as Google Drive so Colab disconnects do not erase completed runs.');z=ap.parse_args();c=yaml.safe_load(z.config.read_text(encoding='utf-8'));tok=AutoTokenizer.from_pretrained(c['model_name']);tok.pad_token=tok.eos_token;raw=[load(a) for a in ARMS];eq,audit=equalize(raw,tok,c['max_length']);out=z.output_root/f'slow_food_test3_shard_{z.shard}';out.mkdir(parents=True,exist_ok=True);audit.to_csv(out/'token_equalization_audit.csv',index=False);plan=[]
  for seed in SEEDS[z.shard*10:(z.shard+1)*10]:
   order=ARMS[:];random.Random(seed).shuffle(order)
   for pos,arm in enumerate(order,1):plan.append({'seed':seed,'order':pos,'arm':arm})
  pd.DataFrame(plan).to_csv(out/'randomized_run_plan.csv',index=False);results=[]
- for x in plan:results.append(run(x['arm'],eq[ARMS.index(x['arm'])],tok,c,out,x['seed'],x['order'],z.max_steps,z.eval_steps));pd.DataFrame(results).to_csv(out/'all_results_checkpoint.csv',index=False)
+ for x in plan:
+  rd=out/f"seed_{x['seed']}"/f"{x['order']:02d}_{x['arm']}";meta_file=rd/'run_metadata.json'
+  if meta_file.exists():
+   saved=json.loads(meta_file.read_text(encoding='utf-8'))
+   if saved.get('train_steps')==z.max_steps:
+    results.append(saved);pd.DataFrame(results).to_csv(out/'all_results_checkpoint.csv',index=False);continue
+  results.append(run(x['arm'],eq[ARMS.index(x['arm'])],tok,c,out,x['seed'],x['order'],z.max_steps,z.eval_steps));pd.DataFrame(results).to_csv(out/'all_results_checkpoint.csv',index=False)
  pd.DataFrame(results).to_csv(out/'all_results.csv',index=False)
 if __name__=='__main__':main()
