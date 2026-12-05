@@ -1,5 +1,37 @@
 # CIaaS T4 Transfer Benchmark
 
+## Test 3 — Slow Food confirmatory protocol (501 records, 30 seeds)
+
+Test 3 is frozen as a Romania–China–USA comparison with exactly 167 distinct
+historical recipe records per country. It does not inflate the earlier 22 pairs
+through paraphrases. Every record retains source and license metadata, and the
+three arms contain the same facts with post-tokenization length matching:
+
+1. flat baseline;
+2. correct CIaaS semantic structure;
+3. label-scrambled CIaaS control.
+
+The primary endpoint is NVML Wh to the first validation checkpoint at
+`eval_loss <= 4.5`; held-out test loss is evaluated separately. Thirty fixed
+seeds are divided into three shards of ten, with arm order randomized within
+each seed. Runs below 3 Wh are flagged as measurement-insufficient.
+
+- Frozen protocol: [TEST3_SLOW_FOOD_PROTOCOL.md](TEST3_SLOW_FOOD_PROTOCOL.md)
+- Dataset manifest and source hashes: [data/slow_food_test3_manifest_v1.json](data/slow_food_test3_manifest_v1.json)
+- Confirmatory runner: `slow_food_test3_confirmatory.py`
+
+Run one shard on each distinct T4:
+
+```bash
+python slow_food_test3_confirmatory.py --shard 0
+python slow_food_test3_confirmatory.py --shard 1
+python slow_food_test3_confirmatory.py --shard 2
+```
+
+Do not describe the result as confirmed until all three hardware shards and an
+untouched external replication are published. Repository publication alone is
+not independent replication.
+
 ## Test 2 — Star Maps (22 records, five seeds)
 
 The Star Maps ablation compares exact post-tokenization length-matched `baseline_flat`, `ciaas_dsl`, and `scrambled_prior` arms on a Tesla T4. It reports energy in both Wh and kWh and includes steps-to-target curves. The structured arm improved test loss against both controls; the energy confidence intervals crossed zero, so this exploratory run does **not** establish an energy-saving claim.

@@ -1,0 +1,38 @@
+{
+  "name": "CIaaS Superintelligence Slow Food Test 3",
+  "version": "1.0.0-preregistered",
+  "records": 501,
+  "countries": {
+    "RO": 167,
+    "CN": 167,
+    "US": 167
+  },
+  "splits": {
+    "train": 399,
+    "eval": 51,
+    "test": 51
+  },
+  "arms": [
+    "baseline",
+    "ciaas_semantic",
+    "ciaas_scrambled"
+  ],
+  "selection": "deterministic lexical ID order; first 167 per country; country-stratified 133/17/17 split",
+  "sources": [
+    {
+      "name": "foodheritage",
+      "url": "https://github.com/zsmagyari/foodheritage",
+      "records": 167
+    },
+    {
+      "name": "Open Recipe Archive",
+      "url": "https://github.com/AdamBouhmad/open-recipe-archive",
+      "records": 334
+    }
+  ],
+  "source_hashes": {
+    "foodheritage_recipes": "4573c166a07ab7b919aa9e5e1814ebed3e83d5fff60b31575cbf2c5989e8363c",
+    "chinese": "e14aacdbb1699cba1d6ef497421465a5d6e743fc6db919e6054e452c6fe4e112",
+    "american": "b5a3a834e708d2d14f51104c3da7f76715fa9aad6dad61b3824317ccac86e5b5"
+  }
+}
