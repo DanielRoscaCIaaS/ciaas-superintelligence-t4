@@ -1,0 +1,8 @@
+{
+  "status": "annotation queue; automated fields are suggestions, not validated facts",
+  "records": 501,
+  "steps": 2774,
+  "records_with_fewer_than_two_steps": [],
+  "input_sha256": "6c0100447ea4bee2bc3fb113d545f743532db484f2df90d5fcc5ab261ef373a4",
+  "output_sha256": "17bedbe1506785d6ca9625a3ad0ecf904ff097d16a2a6982c1a90f547a275188"
+}

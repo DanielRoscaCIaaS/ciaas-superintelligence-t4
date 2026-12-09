@@ -22,7 +22,8 @@ function parseRomanian(html) {
     const number = Number(m[1]);
     const title = decode(m[2]).replace(/\.$/, '');
     const procedure = decode(m[3]);
-    if (number <= 167 && procedure.length >= 40) {
+    const stepCount = procedure.split(/;\s*|,\s*(?=apoĭ|apoi|după|pe urmă|când|și apoi)|(?<=[.!?])\s+(?=[A-ZĂÂÎȘȚ])/iu).filter(x => x.trim().length >= 12).length;
+    if (number <= 192 && procedure.length >= 40 && stepCount >= 2) {
       rows.push({
         candidate_id: `RO-KN1842-${String(number).padStart(3, '0')}`,
         country: 'RO', preparation_name: title, cultural_provenance: 'Moldavia / Romanian-language culinary record (1842)',
