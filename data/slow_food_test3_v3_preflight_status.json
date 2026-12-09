@@ -1,0 +1,33 @@
+{
+  "project": "CIaaS Superintelligence — Slow Food Test 3 — 501",
+  "protocol": "Test 3 V3",
+  "generated_from_sha256": "17bedbe1506785d6ca9625a3ad0ecf904ff097d16a2a6982c1a90f547a275188",
+  "records": 501,
+  "countries": {
+    "RO": 167,
+    "CN": 167,
+    "US": 167
+  },
+  "steps": 2774,
+  "gates": {
+    "balanced_501_and_structurally_valid": true,
+    "semantic_annotation_and_adjudication_complete": false,
+    "duplicate_and_source_leakage_audit_complete": false,
+    "equivalence_groups_frozen": false,
+    "module_a_fact_and_token_equivalence_passed": false,
+    "module_b_transfer_integration_smoke_passed": false,
+    "energy_telemetry_smoke_passed": false,
+    "persistent_smoke_block_externally_verified": false
+  },
+  "pending": {
+    "records_requiring_review": 501,
+    "steps_requiring_review": 2774
+  },
+  "errors": {
+    "duplicate_ids": [],
+    "invalid_step_order_records": [],
+    "invalid_source_records": []
+  },
+  "confirmatory_reload_allowed": false,
+  "status": "STRUCTURAL GATE PASSED; SEMANTIC REVIEW REQUIRED"
+}
