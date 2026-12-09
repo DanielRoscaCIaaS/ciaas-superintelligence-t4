@@ -1,0 +1,26 @@
+{
+  "status": "PASS_AT_PREREGISTERED_THRESHOLDS",
+  "input_sha256": "6c0100447ea4bee2bc3fb113d545f743532db484f2df90d5fcc5ab261ef373a4",
+  "records": 501,
+  "method": "Unicode-normalized word 5-gram Jaccard; review >=0.85; blocking >=0.95; exact normalized hash always blocks",
+  "exact_normalized_duplicates": [],
+  "near_duplicate_review_pairs": [
+    {
+      "a": "US-097-almond-soup",
+      "b": "US-098-almond-soup-2",
+      "countries": "US-US",
+      "jaccard_5gram": 0.92
+    }
+  ],
+  "blocking_pairs": [],
+  "must_share_split_clusters": [
+    {
+      "cluster_id": "LEAK-001",
+      "members": [
+        "US-097-almond-soup",
+        "US-098-almond-soup-2"
+      ]
+    }
+  ],
+  "limitation": "This audit detects textual leakage. Semantic equivalence is handled separately and is not considered leakage by itself."
+}

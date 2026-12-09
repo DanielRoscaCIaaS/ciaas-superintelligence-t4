@@ -12,7 +12,7 @@
   "gates": {
     "balanced_501_and_structurally_valid": true,
     "semantic_annotation_and_adjudication_complete": false,
-    "duplicate_and_source_leakage_audit_complete": false,
+    "duplicate_and_source_leakage_audit_complete": true,
     "equivalence_groups_frozen": false,
     "module_a_fact_and_token_equivalence_passed": false,
     "module_b_transfer_integration_smoke_passed": false,

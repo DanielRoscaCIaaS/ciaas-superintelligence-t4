@@ -4,6 +4,8 @@ import crypto from 'node:crypto';
 const input = process.argv[2] || 'data/slow_food_test3_v3_annotation_queue.jsonl';
 const output = process.argv[3] || 'data/slow_food_test3_v3_preflight_status.json';
 const rows = fs.readFileSync(input, 'utf8').trim().split(/\r?\n/).map(JSON.parse);
+const leakagePath='data/slow_food_test3_v3_leakage_audit.json';
+const leakage=fs.existsSync(leakagePath)?JSON.parse(fs.readFileSync(leakagePath,'utf8')):null;
 const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const countries = Object.fromEntries(['RO','CN','US'].map(c => [c, rows.filter(r => r.country === c).length]));
 const requiredRecordReview = ['material_inputs_review','initial_material_state_review','final_material_state_review','functional_family_review','equivalence_group_review'];
@@ -22,7 +24,7 @@ const report = {
   gates: {
     balanced_501_and_structurally_valid: structural,
     semantic_annotation_and_adjudication_complete: semantic,
-    duplicate_and_source_leakage_audit_complete: false,
+    duplicate_and_source_leakage_audit_complete: leakage?.status === 'PASS_AT_PREREGISTERED_THRESHOLDS',
     equivalence_groups_frozen: false,
     module_a_fact_and_token_equivalence_passed: false,
     module_b_transfer_integration_smoke_passed: false,

@@ -1,0 +1,9 @@
+{
+  "records": 501,
+  "batches": 23,
+  "batch_size": 22,
+  "last_batch_size": 17,
+  "input_sha256": "17bedbe1506785d6ca9625a3ad0ecf904ff097d16a2a6982c1a90f547a275188",
+  "output_sha256": "c13381c3bfd4d141d20655be12806d11fecd8346a3ec79b6f1c5478f65387bce",
+  "policy": "deterministic RO/CN/US interleave; two independent annotators plus adjudication"
+}
