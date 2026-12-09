@@ -1,0 +1,35 @@
+{
+  "status": "SOURCE_QUALIFICATION_IN_PROGRESS",
+  "triad": [
+    {
+      "country": "RO",
+      "preparation": "Mămăligă",
+      "source_status": "qualified_public_domain_procedure",
+      "source_title": "Bucătăria gospodinelor dela sate",
+      "source_year": "1932",
+      "source_url": "https://llll.ro/ana-victor-lazar/bucataria-gospodinelor-dela-sate/",
+      "note": "The digital edition contains an ordered mămăligă procedure with qualitative thermal and mechanical conditions. Exact source spans must be captured in the calibration record."
+    },
+    {
+      "country": "CN",
+      "preparation": "Yùmǐ Zhōu (玉米粥)",
+      "source_status": "institutional_context_found_full_procedure_not_yet_qualified",
+      "source_title": "Tsinghua University labor-union porridge guidance",
+      "source_year": "2004",
+      "source_url": "https://ghxt.cic.tsinghua.edu.cn/ghxt_web/detail.jsp?boardid=2503&seq=35",
+      "note": "Institutional guidance confirms corn-porridge processing considerations, but it does not yet satisfy the complete-record standard for the named calibration preparation. No synthetic completion is permitted."
+    },
+    {
+      "country": "US",
+      "preparation": "Stone-Ground Grits / historical corn-meal mush control",
+      "source_status": "qualified_public_domain_procedure_with_terminology_review",
+      "source_title": "The Whitehouse Cookbook",
+      "source_year": "1887",
+      "source_url": "https://www.gutenberg.org/ebooks/13923",
+      "source_record": "Corn Meal Mush or Hasty Pudding",
+      "note": "The source provides quantities, ordered stirring, qualitative heat, duration and an observable thickening endpoint. Terminology must not be silently relabeled as modern stone-ground grits."
+    }
+  ],
+  "freeze_allowed": false,
+  "reason": "The Chinese calibration record and the US terminology mapping still require source qualification."
+}
