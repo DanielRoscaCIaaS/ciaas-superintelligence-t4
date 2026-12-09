@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CIaaS Slow Food Test 3 V3 documented procedure",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id", "preparation_name", "country", "cultural_provenance", "source", "material_inputs", "initial_material_state", "steps", "final_material_state", "functional_family", "equivalence_group", "annotation_status"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "preparation_name": {"type": "string", "minLength": 1},
+    "country": {"enum": ["RO", "CN", "US"]},
+    "cultural_provenance": {"type": "string", "minLength": 1},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url", "source_record", "license_status"],
+      "properties": {
+        "author": {"type": ["string", "null"]}, "title": {"type": "string", "minLength": 1},
+        "year": {"type": ["string", "null"]}, "url": {"type": "string", "format": "uri"},
+        "source_record": {"type": "string", "minLength": 1}, "license_status": {"type": "string", "minLength": 1}
+      }
+    },
+    "material_inputs": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "quantity", "unit", "documented_state", "documented"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1}, "quantity": {"type": ["number", "string", "null"]},
+          "unit": {"type": ["string", "null"]}, "documented_state": {"type": ["string", "null"]}, "documented": {"type": "boolean"}
+        }
+      }
+    },
+    "initial_material_state": {"type": "string", "minLength": 1},
+    "steps": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["order", "operation", "input_state", "intermediate_state", "observable_transformation", "output_state", "thermal_condition", "duration", "mechanical_operations", "source_evidence", "primitives"],
+        "properties": {
+          "order": {"type": "integer", "minimum": 1}, "operation": {"type": "string", "minLength": 1},
+          "input_state": {"type": "string", "minLength": 1}, "intermediate_state": {"type": ["string", "null"]},
+          "observable_transformation": {"type": ["string", "null"]}, "output_state": {"type": "string", "minLength": 1},
+          "thermal_condition": {"type": ["string", "null"]}, "duration": {"type": ["string", "null"]},
+          "mechanical_operations": {"type": "array", "items": {"type": "string"}},
+          "source_evidence": {"type": "string", "minLength": 1},
+          "primitives": {"type": "array", "uniqueItems": true, "items": {"enum": ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8"]}}
+        }
+      }
+    },
+    "final_material_state": {"type": "string", "minLength": 1},
+    "functional_family": {"type": "string", "minLength": 1},
+    "equivalence_group": {"type": "string", "minLength": 1},
+    "annotation_status": {"enum": ["source_extracted", "reviewed", "adjudicated"]}
+  }
+}
