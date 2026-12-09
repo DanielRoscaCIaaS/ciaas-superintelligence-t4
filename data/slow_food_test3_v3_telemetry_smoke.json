@@ -1,0 +1,14 @@
+{
+  "status": "ENERGY_TELEMETRY_SMOKE_PASS",
+  "scope": "T4 telemetry technical smoke; not a scientific treatment result",
+  "gpu_count": 2,
+  "duration_s": 20.01290439799959,
+  "nvml_samples": 201,
+  "sample_rate_hz_observed": 10.043519721210037,
+  "codecarbon_emissions_kg": 0.00014681291522470184,
+  "hardware": [
+    "Tesla T4, GPU-b9a762fe-bc3d-d639-4486-bf7b0f12940f, 580.178.04",
+    "Tesla T4, GPU-efb63435-29f-99b5-43c9-56d7b16bdd5a, 580.178.04"
+  ],
+  "raw_evidence": "https://www.kaggle.com/datasets/ciaasi/ciaas-slow-food-test3-v3-evidence"
+}

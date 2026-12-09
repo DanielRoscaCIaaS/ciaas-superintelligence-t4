@@ -16,8 +16,8 @@
     "equivalence_groups_frozen": false,
     "module_a_fact_and_token_equivalence_passed": false,
     "module_b_transfer_integration_smoke_passed": true,
-    "energy_telemetry_smoke_passed": false,
-    "persistent_smoke_block_externally_verified": false
+    "energy_telemetry_smoke_passed": true,
+    "persistent_smoke_block_externally_verified": true
   },
   "pending": {
     "records_requiring_review": 501,

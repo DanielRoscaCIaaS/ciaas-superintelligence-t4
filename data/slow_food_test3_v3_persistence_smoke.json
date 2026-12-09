@@ -1,0 +1,13 @@
+{
+  "status": "PERSISTENCE_SMOKE_EXTERNALLY_VERIFIED",
+  "scope": "V3 technical preflight only",
+  "dataset_url": "https://www.kaggle.com/datasets/ciaasi/ciaas-slow-food-test3-v3-evidence",
+  "repository_commit": "8dbc10d525a0dcf4025174113273e3269fe0cb98",
+  "files": {
+    "README.md": "c8b26eba7141602f5b7f8eee914f8d265c343d89a9b69b0f5e7d6f1faaa14dea",
+    "slow_food_test3_v3_telemetry_smoke.json": "38c9c24fee5f71f32c1d7c927e79a0efab3da4e52466a5241ce47e54c4ae30ad",
+    "nvml_10hz.json": "c119dcefc90687b9d4e9be8572308c43ef75b73222476aa549ca57defe15e956",
+    "emissions.csv": "78a496cf0086e62b40ba3f8d7f7f8a2f02235d6c389decf67f206895856e8943"
+  },
+  "external_listing_verified": true
+}
