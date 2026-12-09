@@ -28,7 +28,7 @@ for(const a of A){
     stepDisputes.push({order:x.order,source_evidence:x.source_evidence,annotator_a:Object.fromEntries(fields.map(f=>[f,x[f]])),annotator_b:Object.fromEntries(fields.map(f=>[f,y[f]])),differences,adjudicated:null,rationale:null});
   }
   const recordFields=['material_inputs','initial_material_state','final_material_state','functional_family','equivalence_group'];
-  queue.push({record_id:a.record_id,country:a.country,preparation_name:a.preparation_name,source:a.source,
+  queue.push({record_id:a.record_id,country:a.country,preparation_name:a.preparation_name,cultural_provenance:a.cultural_provenance,source:a.source,
     record_differences:recordFields.filter(f=>canonical(a.record_annotation?.[f])!==canonical(b.record_annotation?.[f])),
     annotator_a:a.record_annotation,annotator_b:b.record_annotation,record_adjudicated:null,record_rationale:null,
     steps:stepDisputes,adjudication_status:'pending',adjudicator:null});
