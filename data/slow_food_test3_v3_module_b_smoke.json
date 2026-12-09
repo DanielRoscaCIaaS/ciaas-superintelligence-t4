@@ -1,0 +1,117 @@
+{
+  "status": "MODULE_B_INTEGRATION_SMOKE_PASS",
+  "scope": "technical synthetic smoke only; not an experimental result",
+  "logical_nodes": 3,
+  "independent_initial_states": true,
+  "held_out_records_excluded": true,
+  "message_token_budget": 8,
+  "messages": [
+    {
+      "sender": "RO",
+      "source_record": "T-RO",
+      "codes": [
+        "P1",
+        "N2",
+        "P3",
+        "N4",
+        "P5",
+        "N6",
+        "N7",
+        "P8"
+      ],
+      "token_count": 8,
+      "graph_hash": "2e5c318e28f529b4c4da49ec313d3cf5fe9c6d94da3486c59a0a8a049ae83fd3"
+    },
+    {
+      "sender": "CN",
+      "source_record": "T-CN",
+      "codes": [
+        "N1",
+        "P2",
+        "P3",
+        "N4",
+        "N5",
+        "P6",
+        "P7",
+        "N8"
+      ],
+      "token_count": 8,
+      "graph_hash": "63fd621e13fc7e4cc4332afb48352f60ddd3658a841341eb9571524c50b0b245"
+    },
+    {
+      "sender": "US",
+      "source_record": "T-US",
+      "codes": [
+        "P1",
+        "P2",
+        "N3",
+        "P4",
+        "N5",
+        "N6",
+        "P7",
+        "N8"
+      ],
+      "token_count": 8,
+      "graph_hash": "b8fa4fa28b07b20c2e6cb1feb32275bb07e225e3e7c632253ccdaddb54e8f05c"
+    }
+  ],
+  "replay_buffer_sizes": {
+    "RO": 2,
+    "CN": 2,
+    "US": 2
+  },
+  "before": [
+    {
+      "id": "RO",
+      "state_hash": "ac574e814cfaa735df5ea0c39afbb28493e8494f5b0e09aea4fc64bf5eca5586",
+      "step": 0
+    },
+    {
+      "id": "CN",
+      "state_hash": "2cee5937f8900d349b1b659b63f5dc85014c87e08ed3e852bc778ba2498ea56c",
+      "step": 0
+    },
+    {
+      "id": "US",
+      "state_hash": "e1847046e6c3bd154abb9169c408746e364b2f3df9deff4d2c8e8826920ce3f2",
+      "step": 0
+    }
+  ],
+  "after": [
+    {
+      "id": "RO",
+      "state_hash": "d210bd1e3779b78b9cc2df001c6c155c265eb0476b565e65eca7846cf46f7215",
+      "step": 1
+    },
+    {
+      "id": "CN",
+      "state_hash": "8fd673d2b2e669a17a136048f3600677945c14c263dfca6323f36b147144df02",
+      "step": 1
+    },
+    {
+      "id": "US",
+      "state_hash": "6e602af04d73abe380026a7833a90bf275f00eaece58f7b8a707afc7fe18d018",
+      "step": 1
+    }
+  ],
+  "integration": [
+    {
+      "node": "RO",
+      "replay_insertions": 2,
+      "parameter_hash_changed": true,
+      "optimizer_step_incremented": true
+    },
+    {
+      "node": "CN",
+      "replay_insertions": 2,
+      "parameter_hash_changed": true,
+      "optimizer_step_incremented": true
+    },
+    {
+      "node": "US",
+      "replay_insertions": 2,
+      "parameter_hash_changed": true,
+      "optimizer_step_incremented": true
+    }
+  ]
+}

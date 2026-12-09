@@ -1,0 +1,22 @@
+{
+  "status": "BLINDED_PACKS_READY",
+  "records": 501,
+  "annotators": [
+    "A",
+    "B"
+  ],
+  "contains_automated_suggestions": false,
+  "source_queue_sha256": "17bedbe1506785d6ca9625a3ad0ecf904ff097d16a2a6982c1a90f547a275188",
+  "files": [
+    {
+      "path": "data/v3_annotation_packs/annotator_a.jsonl",
+      "sha256": "d0c321b76b33d3c100d8e069c49b0d3d5ba534a5c5f3e4abddccf0be8d728f50",
+      "records": 501
+    },
+    {
+      "path": "data/v3_annotation_packs/annotator_b.jsonl",
+      "sha256": "07ebd824cfa2ad5d654be5beb992257517dd049eb0058e7a4a07a83b213a8dc4",
+      "records": 501
+    }
+  ]
+}
