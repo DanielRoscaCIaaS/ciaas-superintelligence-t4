@@ -16,6 +16,12 @@ The primary endpoint is NVML Wh to the first validation checkpoint at
 seeds are divided into three shards of ten, with arm order randomized within
 each seed. Runs below 3 Wh are flagged as measurement-insufficient.
 
+Energy is reported in **Wh (watt-hours)**, not W/h. Instantaneous GPU power is
+sampled in W; integrating those samples over time produces NVML Wh. CodeCarbon's
+raw kWh value is retained for audit and also exported as `codecarbon_energy_wh`.
+Paired semantic-vs-baseline and semantic-vs-scrambled savings are published in
+Wh, percent and 95% confidence intervals.
+
 - Frozen protocol: [TEST3_SLOW_FOOD_PROTOCOL.md](TEST3_SLOW_FOOD_PROTOCOL.md)
 - Dataset manifest and source hashes: [data/slow_food_test3_manifest_v1.json](data/slow_food_test3_manifest_v1.json)
 - Confirmatory runner: `slow_food_test3_confirmatory.py`
@@ -23,10 +29,18 @@ each seed. Runs below 3 Wh are flagged as measurement-insufficient.
 Run one shard on each distinct T4:
 
 ```bash
-python slow_food_test3_confirmatory.py --shard 0
-python slow_food_test3_confirmatory.py --shard 1
-python slow_food_test3_confirmatory.py --shard 2
+python slow_food_test3_confirmatory.py --shard 0 --output-root /persistent/CIaaS_Test3
+python slow_food_test3_confirmatory.py --shard 1 --output-root /persistent/CIaaS_Test3
+python slow_food_test3_confirmatory.py --shard 2 --output-root /persistent/CIaaS_Test3
+python aggregate_slow_food_test3.py --output-root /persistent/CIaaS_Test3
 ```
+
+In Colab, mount Google Drive and use
+`--output-root /content/drive/MyDrive/CIaaS_Test3`. Completed arms are detected
+from their metadata and skipped after a reconnect, so a runtime expiration no
+longer erases or repeats finished work. The aggregator refuses publication
+unless all 90 runs, all 30 seeds, all three arms and at least three distinct T4
+GPU UUIDs are present.
 
 Do not describe the result as confirmed until all three hardware shards and an
 untouched external replication are published. Repository publication alone is
