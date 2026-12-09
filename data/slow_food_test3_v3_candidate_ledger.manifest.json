@@ -1,0 +1,22 @@
+{
+  "status": "candidate ledger; not a validated training corpus",
+  "records": 501,
+  "countries": {
+    "RO": 167,
+    "CN": 167,
+    "US": 167
+  },
+  "output_sha256": "96c01591ca0885c12d5b90dffbeddce11de98f86cbb8f7247c00ffc25728f726",
+  "sources": [
+    "https://llll.ro/200-retete-cercate/",
+    "https://archive.org/details/chinesecookbook00chan",
+    "https://archive.org/details/chinesecookeryin00nolt",
+    "https://www.gutenberg.org/ebooks/60025",
+    "https://www.gutenberg.org/ebooks/12815",
+    "https://www.gutenberg.org/ebooks/13923",
+    "https://www.gutenberg.org/ebooks/12519",
+    "https://www.gutenberg.org/ebooks/48804",
+    "https://www.gutenberg.org/ebooks/65061"
+  ],
+  "prohibited_use": "confirmatory training until schema, provenance, annotation, equivalence and leakage gates pass"
+}
