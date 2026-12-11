@@ -1,0 +1,782 @@
+{
+  "intensity_g_per_kWh": 179.17397566607005,
+  "assumption": "Constant scenario from CodeCarbon 3.3.3 smoke CSV 2026-12-09 USA District of Columbia, PUE 1.0, not location of Colab. No wall, RAM, CPU or network measurement.",
+  "fixed": {
+    "means": {
+      "A1": {
+        "Wh": 0.018164084610689454,
+        "gCO2e_GPU_scenario": 0.0032545312540321098,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.017230491921159552,
+        "gCO2e_GPU_scenario": 0.003087255740196258,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.017039609672640475,
+        "gCO2e_GPU_scenario": 0.0030530546088450164,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.016479722593919197,
+        "gCO2e_GPU_scenario": 0.002952737415026463,
+        "gCO2e_system": null
+      },
+      "B1": {
+        "Wh": 0.05022923065669206,
+        "gCO2e_GPU_scenario": 0.008999770951407563,
+        "gCO2e_system": null
+      },
+      "B5": {
+        "Wh": 0.07672086932585347,
+        "gCO2e_GPU_scenario": 0.01374638317367021,
+        "gCO2e_system": null
+      }
+    },
+    "totals": {
+      "A1": {
+        "Wh": 0.05449225383206836,
+        "gCO2e_GPU_scenario": 0.00976359376209633,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.051691475763478656,
+        "gCO2e_GPU_scenario": 0.009261767220588775,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.05111882901792142,
+        "gCO2e_GPU_scenario": 0.009159163826535048,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.049439167781757595,
+        "gCO2e_GPU_scenario": 0.00885821224507939,
+        "gCO2e_system": null
+      },
+      "B1": {
+        "Wh": 0.15068769197007617,
+        "gCO2e_GPU_scenario": 0.026999312854222687,
+        "gCO2e_system": null
+      },
+      "B5": {
+        "Wh": 0.23016260797756039,
+        "gCO2e_GPU_scenario": 0.041239149521010626,
+        "gCO2e_system": null
+      }
+    },
+    "comparisons": {
+      "A1 minus A2": {
+        "mean_saved": {
+          "Wh": 0.0009335926895299036,
+          "gCO2e_GPU_scenario": 0.0001672755138358518,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 5.139772851424012,
+        "mean_paired_pct": 5.101286596818351,
+        "paired_pct_ci95": [
+          -1.840457238241723,
+          12.043030431878424
+        ],
+        "paired_Wh_ci95": [
+          -0.00039238564637277646,
+          0.0022595710254325837
+        ]
+      },
+      "A3 minus A2": {
+        "mean_saved": {
+          "Wh": -0.0001908822485190767,
+          "gCO2e_GPU_scenario": -3.420113135124178e-05,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": -1.1202266494728774,
+        "mean_paired_pct": -1.4569636077893868,
+        "paired_pct_ci95": [
+          -24.07794418815526,
+          21.164016972576487
+        ],
+        "paired_Wh_ci95": [
+          -0.0040590305644531855,
+          0.0036772660674150317
+        ]
+      },
+      "A4 minus A2": {
+        "mean_saved": {
+          "Wh": -0.0007507693272403535,
+          "gCO2e_GPU_scenario": -0.00013451832516979487,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": -4.555715807481963,
+        "mean_paired_pct": -4.516020586474639,
+        "paired_pct_ci95": [
+          -12.091453739402954,
+          3.0594125664536778
+        ],
+        "paired_Wh_ci95": [
+          -0.002041994723497169,
+          0.0005404560690164618
+        ]
+      },
+      "B1 minus B5": {
+        "mean_saved": {
+          "Wh": -0.0264916386691614,
+          "gCO2e_GPU_scenario": -0.004746612222262646,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": -52.7414780652865,
+        "mean_paired_pct": -52.845339609256705,
+        "paired_pct_ci95": [
+          -70.25620281928097,
+          -35.43447639923244
+        ],
+        "paired_Wh_ci95": [
+          -0.03390622156507943,
+          -0.019077055773243378
+        ]
+      }
+    }
+  },
+  "first_hit_rounded": {
+    "means": {
+      "A1": {
+        "Wh": 0.0008724,
+        "gCO2e_GPU_scenario": 0.0001563113763710795,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.0003948,
+        "gCO2e_GPU_scenario": 7.073788559296445e-05,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.0009981333333333334,
+        "gCO2e_GPU_scenario": 0.00017883951757816005,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.0008057666666666667,
+        "gCO2e_GPU_scenario": 0.00014437241712586372,
+        "gCO2e_system": null
+      },
+      "B1": {
+        "Wh": 0.0012905,
+        "gCO2e_GPU_scenario": 0.00023122401559706342,
+        "gCO2e_system": null
+      },
+      "B5": {
+        "Wh": 0.002995833333333333,
+        "gCO2e_GPU_scenario": 0.000536775368766268,
+        "gCO2e_system": null
+      }
+    },
+    "totals": {
+      "A1": {
+        "Wh": 0.0026172,
+        "gCO2e_GPU_scenario": 0.00046893412911323855,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.0011844,
+        "gCO2e_GPU_scenario": 0.00021221365677889337,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.0029944,
+        "gCO2e_GPU_scenario": 0.0005365185527344801,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.0024173000000000003,
+        "gCO2e_GPU_scenario": 0.00043311725137759117,
+        "gCO2e_system": null
+      },
+      "B1": {
+        "Wh": 0.0038715,
+        "gCO2e_GPU_scenario": 0.0006936720467911902,
+        "gCO2e_system": null
+      },
+      "B5": {
+        "Wh": 0.008987499999999999,
+        "gCO2e_GPU_scenario": 0.0016103261062988044,
+        "gCO2e_system": null
+      }
+    },
+    "comparisons": {
+      "A1 minus A2": {
+        "mean_saved": {
+          "Wh": 0.00047759999999999995,
+          "gCO2e_GPU_scenario": 8.557349077811505e-05,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 54.74552957359009,
+        "mean_paired_pct": 39.572754040589494,
+        "paired_pct_ci95": [
+          -61.83325259362213,
+          140.97876067480112
+        ],
+        "paired_Wh_ci95": [
+          -0.0008238412988329405,
+          0.0017790412988329402
+        ]
+      },
+      "A3 minus A2": {
+        "mean_saved": {
+          "Wh": 0.0006033333333333333,
+          "gCO2e_GPU_scenario": 0.0001081016319851956,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 60.44616617686348,
+        "mean_paired_pct": 57.49195471724828,
+        "paired_pct_ci95": [
+          26.876682600312208,
+          88.10722683418435
+        ],
+        "paired_Wh_ci95": [
+          -0.00027850472657227083,
+          0.0014851713932389375
+        ]
+      },
+      "A4 minus A2": {
+        "mean_saved": {
+          "Wh": 0.00041096666666666666,
+          "gCO2e_GPU_scenario": 7.363453153289926e-05,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 51.00318537210938,
+        "mean_paired_pct": 37.845076033948104,
+        "paired_pct_ci95": [
+          -58.97863701722355,
+          134.66878908511976
+        ],
+        "paired_Wh_ci95": [
+          -0.0006636982583374129,
+          0.001485631591670746
+        ]
+      },
+      "B1 minus B5": {
+        "mean_saved": {
+          "Wh": -0.0017053333333333332,
+          "gCO2e_GPU_scenario": -0.0003055513531692048,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": -132.14516337336948,
+        "mean_paired_pct": -134.15893438059098,
+        "paired_pct_ci95": [
+          -383.89206583106477,
+          115.57419706988281
+        ],
+        "paired_Wh_ci95": [
+          -0.0046435538599475515,
+          0.0012328871932808852
+        ]
+      }
+    }
+  },
+  "A_block_wh": {
+    "means": {
+      "A1": {
+        "Wh": 0.015055877132760406,
+        "gCO2e_GPU_scenario": 0.0026976213630165533,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.007932711864333902,
+        "gCO2e_GPU_scenario": 0.0014213355225461076,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.01381706350326351,
+        "gCO2e_GPU_scenario": 0.002475658199910281,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.014471796296220458,
+        "gCO2e_GPU_scenario": 0.002592969277423327,
+        "gCO2e_system": null
+      }
+    },
+    "totals": {
+      "A1": {
+        "Wh": 0.12044701706208324,
+        "gCO2e_GPU_scenario": 0.021580970904132427,
+        "gCO2e_system": null
+      },
+      "A2": {
+        "Wh": 0.06346169491467121,
+        "gCO2e_GPU_scenario": 0.011370684180368861,
+        "gCO2e_system": null
+      },
+      "A3": {
+        "Wh": 0.11053650802610808,
+        "gCO2e_GPU_scenario": 0.019805265599282248,
+        "gCO2e_system": null
+      },
+      "A4": {
+        "Wh": 0.11577437036976367,
+        "gCO2e_GPU_scenario": 0.020743754219386616,
+        "gCO2e_system": null
+      }
+    },
+    "comparisons": {
+      "A1 minus A2": {
+        "mean_saved": {
+          "Wh": 0.007123165268426503,
+          "gCO2e_GPU_scenario": 0.0012762858404704457,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 47.311526293788994,
+        "mean_paired_pct": 46.510741497953596,
+        "paired_pct_ci95": [
+          40.4092753709536,
+          52.61220762495359
+        ],
+        "paired_Wh_ci95": [
+          0.005443022045701139,
+          0.008803308491151868
+        ]
+      },
+      "A3 minus A2": {
+        "mean_saved": {
+          "Wh": 0.005884351638929609,
+          "gCO2e_GPU_scenario": 0.0010543226773641731,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 42.587570344015276,
+        "mean_paired_pct": 41.774270441675334,
+        "paired_pct_ci95": [
+          34.317379623752615,
+          49.23116125959805
+        ],
+        "paired_Wh_ci95": [
+          0.0043218456781651746,
+          0.007446857599694044
+        ]
+      },
+      "A4 minus A2": {
+        "mean_saved": {
+          "Wh": 0.0065390844318865575,
+          "gCO2e_GPU_scenario": 0.0011716337548772196,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 45.18502263326042,
+        "mean_paired_pct": 44.66049033316316,
+        "paired_pct_ci95": [
+          39.018279264626734,
+          50.302701401699586
+        ],
+        "paired_Wh_ci95": [
+          0.0052071070495570415,
+          0.007871061814216073
+        ]
+      }
+    }
+  },
+  "A_per_run": {
+    "A1": {
+      "mean": {
+        "Wh": 0.0009409923207975253,
+        "gCO2e_GPU_scenario": 0.00016860133518853458,
+        "gCO2e_system": null
+      },
+      "mean_step_accuracy_loss": [
+        54.1015625,
+        0.6717346576042473,
+        0.623394476249814
+      ],
+      "samples": [
+        24,
+        20,
+        20,
+        19,
+        22,
+        22,
+        18,
+        16
+      ],
+      "block_wh": [
+        0.018305997315070485,
+        0.014697622116564736,
+        0.014904783882984551,
+        0.013798620805539329,
+        0.01647784127257944,
+        0.017128059742635378,
+        0.01355737372140846,
+        0.011576718205300858
+      ]
+    },
+    "A2": {
+      "mean": {
+        "Wh": 0.0004957944915208689,
+        "gCO2e_GPU_scenario": 8.883347015913173e-05,
+        "gCO2e_system": null
+      },
+      "mean_step_accuracy_loss": [
+        29.296875,
+        0.6704634078778327,
+        0.6524668475612998
+      ],
+      "samples": [
+        12,
+        10,
+        12,
+        11,
+        11,
+        12,
+        11,
+        11
+      ],
+      "block_wh": [
+        0.008177847283498497,
+        0.006904196668533811,
+        0.008651310319196345,
+        0.007995497958484095,
+        0.00772585224352324,
+        0.00858438467514598,
+        0.007882907507475495,
+        0.0075396982588137465
+      ]
+    },
+    "A3": {
+      "mean": {
+        "Wh": 0.0008635664689539694,
+        "gCO2e_GPU_scenario": 0.00015472863749439256,
+        "gCO2e_system": null
+      },
+      "mean_step_accuracy_loss": [
+        52.9296875,
+        0.6697860113345087,
+        0.6256646853871644
+      ],
+      "samples": [
+        18,
+        22,
+        19,
+        19,
+        20,
+        17,
+        15,
+        18
+      ],
+      "block_wh": [
+        0.01321195714476634,
+        0.01611050996987774,
+        0.013777966745608855,
+        0.014534512419703908,
+        0.015292990699414645,
+        0.013130406453331415,
+        0.01110932317613374,
+        0.013368841417271442
+      ]
+    },
+    "A4": {
+      "mean": {
+        "Wh": 0.0009044872685137786,
+        "gCO2e_GPU_scenario": 0.00016206057983895794,
+        "gCO2e_system": null
+      },
+      "mean_step_accuracy_loss": [
+        54.296875,
+        0.6718672746792436,
+        0.622805361635983
+      ],
+      "samples": [
+        21,
+        19,
+        19,
+        22,
+        21,
+        19,
+        18,
+        16
+      ],
+      "block_wh": [
+        0.015439327287377064,
+        0.014176329189584001,
+        0.014014669618982714,
+        0.016957054299727006,
+        0.01570954373882223,
+        0.013974080233463833,
+        0.013806081198195623,
+        0.011697284803611197
+      ]
+    }
+  },
+  "B_fixed": {
+    "means": {
+      "B1p": {
+        "Wh": 0.055500209542781016,
+        "gCO2e_GPU_scenario": 0.009944193194080034,
+        "gCO2e_system": null
+      },
+      "B5p": {
+        "Wh": 0.07850198719196365,
+        "gCO2e_GPU_scenario": 0.014065513142871036,
+        "gCO2e_system": null
+      },
+      "B6": {
+        "Wh": 0.054286492472749616,
+        "gCO2e_GPU_scenario": 0.009726726681308735,
+        "gCO2e_system": null
+      }
+    },
+    "totals": {
+      "B1p": {
+        "Wh": 0.16650062862834303,
+        "gCO2e_GPU_scenario": 0.0298325795822401,
+        "gCO2e_system": null
+      },
+      "B5p": {
+        "Wh": 0.23550596157589093,
+        "gCO2e_GPU_scenario": 0.04219653942861311,
+        "gCO2e_system": null
+      },
+      "B6": {
+        "Wh": 0.16285947741824885,
+        "gCO2e_GPU_scenario": 0.029180180043926206,
+        "gCO2e_system": null
+      }
+    },
+    "comparisons": {
+      "B1p minus B5p": {
+        "mean_saved": {
+          "Wh": -0.02300177764918263,
+          "gCO2e_GPU_scenario": -0.0041213199487910015,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": -41.44448793738744,
+        "mean_paired_pct": -41.43694754075775,
+        "paired_pct_ci95": [
+          -45.391071221885156,
+          -37.482823859630344
+        ],
+        "paired_Wh_ci95": [
+          -0.025865768901089322,
+          -0.020137786397275936
+        ]
+      },
+      "B1p minus B6": {
+        "mean_saved": {
+          "Wh": 0.0012137170700313958,
+          "gCO2e_GPU_scenario": 0.00021746651277129917,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 2.1868693470352234,
+        "mean_paired_pct": 2.0950402194863345,
+        "paired_pct_ci95": [
+          -12.91581440967053,
+          17.1058948486432
+        ],
+        "paired_Wh_ci95": [
+          -0.007126596940133934,
+          0.009554031080196725
+        ]
+      },
+      "B5p minus B6": {
+        "mean_saved": {
+          "Wh": 0.024215494719214026,
+          "gCO2e_GPU_scenario": 0.004338786461562302,
+          "gCO2e_system": null
+        },
+        "ratio_saving_pct": 30.846983096108172,
+        "mean_paired_pct": 30.761465189993654,
+        "paired_pct_ci95": [
+          19.270886292374765,
+          42.252044087612546
+        ],
+        "paired_Wh_ci95": [
+          0.013667433365732867,
+          0.034763556072695184
+        ]
+      }
+    }
+  },
+  "B_detail": {
+    "B1p": {
+      "phase": {
+        "startup": {
+          "Wh": 2.903645517545317e-05,
+          "gCO2e_GPU_scenario": 5.20257711303558e-06,
+          "gCO2e_system": null
+        },
+        "local": {
+          "Wh": 0.05290114108861645,
+          "gCO2e_GPU_scenario": 0.009478507766119103,
+          "gCO2e_system": null
+        },
+        "eval": {
+          "Wh": 0.0025686980219513517,
+          "gCO2e_GPU_scenario": 0.00046024383687859376,
+          "gCO2e_system": null
+        },
+        "end": {
+          "Wh": 1.3339770377647036e-06,
+          "gCO2e_GPU_scenario": 2.390139693035492e-07,
+          "gCO2e_system": null
+        }
+      },
+      "final": [
+        0.7341465950012207,
+        0.5822571317354838
+      ],
+      "duplicate": 0,
+      "total": 0,
+      "first_hits": [
+        {
+          "Wh": 0.0015221024264189214,
+          "gCO2e_GPU_scenario": 0.00027272114311244997,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.001335496726835648,
+          "gCO2e_GPU_scenario": 0.00023928625803616658,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.001802955137978031,
+          "gCO2e_GPU_scenario": 0.0003230426400190917,
+          "gCO2e_system": null
+        }
+      ]
+    },
+    "B5p": {
+      "phase": {
+        "startup": {
+          "Wh": 2.7119873377714248e-05,
+          "gCO2e_GPU_scenario": 4.8591755326454744e-06,
+          "gCO2e_system": null
+        },
+        "local": {
+          "Wh": 0.025267091482557933,
+          "gCO2e_GPU_scenario": 0.004527205234448201,
+          "gCO2e_system": null
+        },
+        "encoding": {
+          "Wh": 0.011357566842204984,
+          "gCO2e_GPU_scenario": 0.002034980405011,
+          "gCO2e_system": null
+        },
+        "transfer_decode": {
+          "Wh": 0.007544550832221577,
+          "gCO2e_GPU_scenario": 0.0013517871672238974,
+          "gCO2e_system": null
+        },
+        "integration": {
+          "Wh": 0.019252857722075325,
+          "gCO2e_GPU_scenario": 0.0034496110609974332,
+          "gCO2e_system": null
+        },
+        "post": {
+          "Wh": 0.012657000388858319,
+          "gCO2e_GPU_scenario": 0.0022678050796787396,
+          "gCO2e_system": null
+        },
+        "eval": {
+          "Wh": 0.0023943864440708635,
+          "gCO2e_GPU_scenario": 0.0004290117384651209,
+          "gCO2e_system": null
+        },
+        "end": {
+          "Wh": 1.4136065969403793e-06,
+          "gCO2e_GPU_scenario": 2.532815140015916e-07,
+          "gCO2e_system": null
+        }
+      },
+      "final": [
+        0.6320547064145406,
+        1.7113275130589802
+      ],
+      "duplicate": 109323,
+      "total": 144000,
+      "first_hits": [
+        {
+          "Wh": 0.00728400114417983,
+          "gCO2e_GPU_scenario": 0.0013051034437589033,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.0017780760942371703,
+          "gCO2e_GPU_scenario": 0.0003185849628412716,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.0018463229813104648,
+          "gCO2e_GPU_scenario": 0.0003308130289250271,
+          "gCO2e_system": null
+        }
+      ]
+    },
+    "B6": {
+      "phase": {
+        "startup": {
+          "Wh": 3.340430638497591e-05,
+          "gCO2e_GPU_scenario": 5.985182379363622e-06,
+          "gCO2e_system": null
+        },
+        "local": {
+          "Wh": 0.02553273502110484,
+          "gCO2e_GPU_scenario": 0.004574801643359654,
+          "gCO2e_system": null
+        },
+        "encoding": {
+          "Wh": 0.00025930766514130235,
+          "gCO2e_GPU_scenario": 4.646118528405315e-05,
+          "gCO2e_system": null
+        },
+        "transfer_decode": {
+          "Wh": 0.0002535542675333784,
+          "gCO2e_GPU_scenario": 4.5430326161053756e-05,
+          "gCO2e_system": null
+        },
+        "cache_lookup": {
+          "Wh": 0.0010780660292819683,
+          "gCO2e_GPU_scenario": 0.00019316137649698413,
+          "gCO2e_system": null
+        },
+        "integration": {
+          "Wh": 0.012208051453695773,
+          "gCO2e_GPU_scenario": 0.0021873651140946176,
+          "gCO2e_system": null
+        },
+        "post": {
+          "Wh": 0.01252781664079458,
+          "gCO2e_GPU_scenario": 0.002244658713946715,
+          "gCO2e_system": null
+        },
+        "eval": {
+          "Wh": 0.0023922657079459035,
+          "gCO2e_GPU_scenario": 0.0004286317577422731,
+          "gCO2e_system": null
+        },
+        "end": {
+          "Wh": 1.2913808668963782e-06,
+          "gCO2e_GPU_scenario": 2.3138184402092012e-07,
+          "gCO2e_system": null
+        }
+      },
+      "final": [
+        0.6901430090268453,
+        0.6729046702384949
+      ],
+      "duplicate": 124402,
+      "total": 144000,
+      "first_hits": [
+        {
+          "Wh": 0.0033375333796189987,
+          "gCO2e_GPU_scenario": 0.0005979991245445511,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.001811739652475649,
+          "gCO2e_GPU_scenario": 0.0003246165964059262,
+          "gCO2e_system": null
+        },
+        {
+          "Wh": 0.0031386711952873852,
+          "gCO2e_GPU_scenario": 0.000562368196368217,
+          "gCO2e_system": null
+        }
+      ]
+    }
+  }
+}

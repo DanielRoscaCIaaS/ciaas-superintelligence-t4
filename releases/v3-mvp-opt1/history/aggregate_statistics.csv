@@ -1,0 +1,4 @@
+layer,n_seeds,energy_saving_percent_mean,energy_saving_percent_sd,energy_saving_percent_ci95_low,energy_saving_percent_ci95_high,energy_saving_wh_mean,energy_saving_wh_sd,energy_saving_wh_ci95_low,energy_saving_wh_ci95_high,test_loss_improvement_mean,test_loss_improvement_sd,test_loss_improvement_ci95_low,test_loss_improvement_ci95_high,joint_criterion_pass_rate,directionally_consistent_all_seeds
+ceramic_22x22,5,7.175160,10.122189,-5.391183,19.741503,0.001356,0.001829,-0.000914,0.003626,-0.011875,0.013922,-0.029158,0.005409,0.0,False
+slow_food_22,5,24.457583,15.458097,5.266898,43.648268,0.003214,0.002240,0.000433,0.005995,0.395947,0.008038,0.385967,0.405926,1.0,True
+linguistic_triads_22,5,21.745125,16.759084,0.939310,42.550940,0.002889,0.002316,0.000013,0.005765,0.804330,0.012702,0.788561,0.820098,0.8,False

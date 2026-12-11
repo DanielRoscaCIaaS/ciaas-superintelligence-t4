@@ -1,0 +1,51 @@
+{
+  "archive_sha256": "6ddf8a04407fb08159b4a9c6d02233586689bf2662fb28b127b8cda0d5a33aef",
+  "code_sha256": "abc60e9df97d1a0ed4595760fe9f6053ebeb1c0c1ca65b3f79d85b74c55297b5",
+  "mean_paired_percent": 24.4575832,
+  "ci95": [
+    5.266898485691019,
+    43.648267914308974
+  ],
+  "historical_ci_g_kwh": null,
+  "wh": null,
+  "rows": [
+    {
+      "seed": "42",
+      "baseline_g": 0.013314,
+      "semantic_g": 0.008827,
+      "paired_percent": 33.702237
+    },
+    {
+      "seed": "137",
+      "baseline_g": 0.010309,
+      "semantic_g": 0.009814,
+      "paired_percent": 4.809093
+    },
+    {
+      "seed": "314",
+      "baseline_g": 0.013533,
+      "semantic_g": 0.008834,
+      "paired_percent": 34.720796
+    },
+    {
+      "seed": "2025",
+      "baseline_g": 0.010128,
+      "semantic_g": 0.009038,
+      "paired_percent": 10.763071
+    },
+    {
+      "seed": "8675309",
+      "baseline_g": 0.01384,
+      "semantic_g": 0.00854,
+      "paired_percent": 38.292719
+    }
+  ],
+  "scenario_reference": {
+    "codecarbon": "3.3.3",
+    "timestamp": "2026-12-09T20:49:05",
+    "region": "district of columbia",
+    "emissions_kg": 0.0001447229167960093,
+    "kwh": 0.000807722864093456,
+    "factor": 179.17397566607005
+  }
+}
