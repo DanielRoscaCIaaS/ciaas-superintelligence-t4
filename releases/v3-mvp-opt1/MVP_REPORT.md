@@ -24,3 +24,15 @@ First checkpoint at ≥65% accuracy and loss ≤0.68, sampled every 25 steps. So
 One Colab T4, feedforward pairwise ranking on hashed byte bigrams and eight categorical slots. 274,492 byte-plus-slot units per corpus pass per arm, fixed vector widths. IDs and routing fields stay outside model features. Native language remains visible. A1 and A4 use different constant slot codes. Three logical nodes run sequentially on one GPU. B5 replaces every fourth update with remote ordered primitive pairs serialized locally. GPU windows include validation, waiting and replay. No separate physical nodes or full V3 B2–B4 graph study. Repeated evaluation uses the same 36 recipes. No independent final test.
 
 [Public evidence and reproduction guide](README.md) · Public edition uses numerical features. The original source-text package remains private.
+
+## Project context and contact
+
+An AI research project within Place Branding Hunedoara and the Just Transition of the Jiu Valley — The Land of the Momârlani. Strategic growth context: UNRIVALS — Fractional CMO + Growth ABM for Big Tech.
+
+- **English methodology:** [Europe Genesys — Superintelligence](https://europegenesys.com/superintelligence)
+- **Romanian context:** [Ținutul Momârlanilor — Bucătăria chineză](https://tinutulmomarlanilor.ro/bucataria-chineza/)
+- **Place-branding and strategic growth context:** [UNRIVALS — Place Branding Hunedoara](https://unrivals.com/place-branding-hunedoara) · **Fractional CMO + Growth ABM for Big Tech**
+
+**Media contact / Investor Relations**
+
+[daniel.rosca@unrivals.ro](mailto:daniel.rosca@unrivals.ro) · [letstalk@b2b-strategy.ro](mailto:letstalk@b2b-strategy.ro) · [roscadaniel@gmail.com](mailto:roscadaniel@gmail.com) · +40 758 273 142

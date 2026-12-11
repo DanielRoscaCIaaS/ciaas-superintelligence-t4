@@ -66,3 +66,15 @@ B6 față de B5p economisește 30,85%, 0,02421549 Wh și 0,00433879 g. Față de
 ## Dovezi
 
 [Public evidence and reproduction guide](README.md) · Public edition uses numerical features. The original source-text package remains private.
+
+## Project context and contact
+
+An AI research project within Place Branding Hunedoara and the Just Transition of the Jiu Valley — The Land of the Momârlani. Strategic growth context: UNRIVALS — Fractional CMO + Growth ABM for Big Tech.
+
+- **English methodology:** [Europe Genesys — Superintelligence](https://europegenesys.com/superintelligence)
+- **Romanian context:** [Ținutul Momârlanilor — Bucătăria chineză](https://tinutulmomarlanilor.ro/bucataria-chineza/)
+- **Place-branding and strategic growth context:** [UNRIVALS — Place Branding Hunedoara](https://unrivals.com/place-branding-hunedoara) · **Fractional CMO + Growth ABM for Big Tech**
+
+**Media contact / Investor Relations**
+
+[daniel.rosca@unrivals.ro](mailto:daniel.rosca@unrivals.ro) · [letstalk@b2b-strategy.ro](mailto:letstalk@b2b-strategy.ro) · [roscadaniel@gmail.com](mailto:roscadaniel@gmail.com) · +40 758 273 142

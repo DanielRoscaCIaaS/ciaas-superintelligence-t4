@@ -61,10 +61,14 @@ The previous Slow Food 22 estimate was 24.457583% (95% CI 5.27–43.65%) average
 
 Sequential scheduling with verified checkpoints reduced idle time. The reported 82.9× triage throughput change describes examination speed only. Recovery after an ordering error, 107 review questions and two non-food procedures motivate a Cognitive Expert Review Engine. B5p encoding and transfer together occupied about 0.01890 Wh per run. Caching reduced this cost but increased repeated replay. Of 144,000 received pairs, 109,323 repeated in B5p and 124,402 in B6. The energy of avoidable work cannot be isolated from mixed batches. Independent replication should test new sources, longer windows and physically separated nodes.
 
-Independent Experimental Replication → Computational Scaling → Technology Industrialization. AROBS ↔ Codingscape is a proposed collaboration direction. No institutional endorsement or independent replication is claimed.
+## Project context and contact
 
-AI research within Place Branding Hunedoara, Just Transition Jiu Valley, The Land of Momârlans. UNRIVALS · Fractional CMO + Growth ABM Big Tech.
+An AI research project within Place Branding Hunedoara and the Just Transition of the Jiu Valley — The Land of the Momârlani. Strategic growth context: UNRIVALS — Fractional CMO + Growth ABM for Big Tech.
 
-[English research context](https://europegenesys.com/superintelligence/) · [Romanian culinary context](https://tinutulmomarlanilor.ro/bucataria-chineza/) · [UNRIVALS — Place Branding Hunedoara](https://unrivals.com/place-branding-hunedoara)
+- **English methodology:** [Europe Genesys — Superintelligence](https://europegenesys.com/superintelligence)
+- **Romanian context:** [Ținutul Momârlanilor — Bucătăria chineză](https://tinutulmomarlanilor.ro/bucataria-chineza/)
+- **Place-branding and strategic growth context:** [UNRIVALS — Place Branding Hunedoara](https://unrivals.com/place-branding-hunedoara) · **Fractional CMO + Growth ABM for Big Tech**
 
-**Media contact and investor relations** · Daniel Roșca · daniel.rosca@unrivals.ro · letstalk@b2b-strategy.ro · roscadaniel@gmail.com · +40 758 273 142
+**Media contact / Investor Relations**
+
+[daniel.rosca@unrivals.ro](mailto:daniel.rosca@unrivals.ro) · [letstalk@b2b-strategy.ro](mailto:letstalk@b2b-strategy.ro) · [roscadaniel@gmail.com](mailto:roscadaniel@gmail.com) · +40 758 273 142

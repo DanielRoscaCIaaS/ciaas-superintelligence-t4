@@ -6,6 +6,18 @@
 
 [Results, limitations, contacts and replication](releases/v3-mvp-opt1/README.md) · [Download ZIP](releases/v3-mvp-opt1/CIaaS-Opt1.zip) · [SHA-256](releases/v3-mvp-opt1/CIaaS-Opt1.zip.sha256) · [Read-only Colab](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.0-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
 
+## Project context and contact
+
+An AI research project within Place Branding Hunedoara and the Just Transition of the Jiu Valley — The Land of the Momârlani. Strategic growth context: UNRIVALS — Fractional CMO + Growth ABM for Big Tech.
+
+- **English methodology:** [Europe Genesys — Superintelligence](https://europegenesys.com/superintelligence)
+- **Romanian context:** [Ținutul Momârlanilor — Bucătăria chineză](https://tinutulmomarlanilor.ro/bucataria-chineza/)
+- **Place-branding and strategic growth context:** [UNRIVALS — Place Branding Hunedoara](https://unrivals.com/place-branding-hunedoara) · **Fractional CMO + Growth ABM for Big Tech**
+
+**Media contact / Investor Relations**
+
+[daniel.rosca@unrivals.ro](mailto:daniel.rosca@unrivals.ro) · [letstalk@b2b-strategy.ro](mailto:letstalk@b2b-strategy.ro) · [roscadaniel@gmail.com](mailto:roscadaniel@gmail.com) · +40 758 273 142
+
 ## Test 3 — Slow Food confirmatory protocol (501 records, 30 seeds)
 
 Test 3 is frozen as a Romania–China–USA comparison with exactly 167 distinct
