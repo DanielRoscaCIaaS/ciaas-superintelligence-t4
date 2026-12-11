@@ -2,6 +2,10 @@
 
 ## New release · CIaaS V3 MVP + Optimization 1
 
+![Original Slow Food Cognitive CIaaS Map](Slow-Food-Cognitive-Map.png)
+
+The original conceptual map illustrates the P1–P8 framework. Its diagram and example scores are separate from the measured MVP results.
+
 **47.31% lower GPU energy to first common threshold** on one T4 across 128 paired seeds, measured in eight blocks per arm. At 1,000 steps the original difference was 5.14%. Distributed B5 consumed 52.74% more. Emissions are scenario estimates. This exploratory release is separate from the confirmatory protocol below.
 
 [Results, limitations, contacts and replication](releases/v3-mvp-opt1/README.md) · [Download ZIP](releases/v3-mvp-opt1/CIaaS-Opt1.zip) · [SHA-256](releases/v3-mvp-opt1/CIaaS-Opt1.zip.sha256) · [Read-only Colab](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.1-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
