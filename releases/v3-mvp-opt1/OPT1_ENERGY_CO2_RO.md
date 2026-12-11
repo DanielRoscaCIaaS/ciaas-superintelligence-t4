@@ -1,6 +1,6 @@
 # CIaaS V3 · MVP 490 · Optimizare 1 · 11 decembrie 2026
 
-[Notebook Colab și arhiva CIaaS-Opt1.zip](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.0-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
+[Notebook Colab și arhiva CIaaS-Opt1.zip](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.1-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
 
 ## Cum se citesc măsurătorile
 

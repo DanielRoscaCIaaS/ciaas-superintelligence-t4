@@ -1,6 +1,6 @@
 # CIaaS V3 · Exploratory MVP · 11 December 2026
 
-[Colab notebook and embedded evidence](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.0-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
+[Colab notebook and embedded evidence](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.1-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb)
 
 The three paired seeds (41–43) give no reliable evidence of energy savings at equivalent performance. All 18 runs finished. The measured GPU windows sum to 0.587592 Wh. Local preparation, model setup, feature generation, warm-up, checkpoint writes, host CPU and physical network energy are outside that total.
 

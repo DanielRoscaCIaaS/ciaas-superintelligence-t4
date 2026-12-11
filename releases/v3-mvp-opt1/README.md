@@ -2,7 +2,7 @@
 
 **⚡ 47.31% lower measured GPU energy to the first common learning threshold** for semantic A2 versus conventional A1 on one NVIDIA Tesla T4. This exploratory result concerns ordering pairs of recipe steps on a fixed evaluation set. It does not establish a general saving for AI training, a whole-system reduction or independent replication.
 
-[Open the read-only Colab notebook](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.0-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb) · [Download the public reproduction archive](CIaaS-Opt1.zip) · [SHA-256](CIaaS-Opt1.zip.sha256) · [English MVP report](MVP_REPORT.md) · [Optimization report in Romanian](OPT1_ENERGY_CO2_RO.md) · [Machine-readable statistics](carbon_summary.json)
+[Open the read-only Colab notebook](https://colab.research.google.com/github/DanielRoscaCIaaS/ciaas-superintelligence-t4/blob/v3.0.1-mvp-opt1/releases/v3-mvp-opt1/CIaaS.ipynb) · [Download the public reproduction archive](CIaaS-Opt1.zip) · [SHA-256](CIaaS-Opt1.zip.sha256) · [English MVP report](MVP_REPORT.md) · [Optimization report in Romanian](OPT1_ENERGY_CO2_RO.md) · [Machine-readable statistics](carbon_summary.json)
 
 ## What the experiment measured
 
