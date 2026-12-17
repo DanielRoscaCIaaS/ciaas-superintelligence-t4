@@ -1,5 +1,11 @@
 # CIaaS T4 Transfer Benchmark
 
+## Test 4 — Optimization 2 · 54.23% gross GPU-energy reduction
+
+Recovered original Colab and Kaggle measurements on two physical Tesla T4 nodes (two orders per node, three reset seeds, nine arms). Baseline **0.279562819 Wh → share3 0.127959077 Wh (54.23% less gross GPU energy)**; observed final accuracy **71.72% → 72.29%**; local updates **1,000 → 350 (−65%)**. The matched no-exchange control skip3 saved **54.07%**; the incremental gross contrast is **0.16 percentage points**, not a separately validated Shared AI effect. At the joint sustained threshold, share3 saves 41.67% versus B0 but consumes 26.18% more GPU energy than skip3. This exploratory pair-ranking GPU pilot is distinct from Optimization 1, the frozen Test 3 confirmatory protocol, and [T5 SkyMap](https://github.com/DanielRoscaCIaaS/ciaas-t5-skymap). No whole-system or independent validation claim.
+
+[Evidence register and primary notebook links](test4/opt2/README.md) · [Original Colab POOL4/RATIO4 output and notebook SHA-256](test4/opt2/evidence/colab-pool4-ratio4.json) · [Recomputed JSON](test4/opt2/summary.json) · [Recompute script](test4/opt2/recompute.py)
+
 ## New release · CIaaS V3 MVP + Optimization 1
 
 **47.31% lower GPU energy to first common threshold** on one T4 across 128 paired seeds, measured in eight blocks per arm. At 1,000 steps the original difference was 5.14%. Distributed B5 consumed 52.74% more. Emissions are scenario estimates. This exploratory release is separate from the confirmatory protocol below.
