@@ -1,0 +1,122 @@
+{
+  "status": "EXPLORATORY_PHYSICAL_GPU_PILOT_NOT_INDEPENDENT_VALIDATION",
+  "evidence_sha256": {
+    "colab-0": "dd4af96e7442cd6e05542e2ca3246ca7593465e070f2c507da20f920af6713b0",
+    "colab-1": "b257255873dba0ed3e88974954f4a03e8a1e60eb4ce30e155efbfb9af607dda0",
+    "kaggle-0": "d5c01856812f902a530ff1d772d21ae305c2a6d2607637b280d8001021c92d8c",
+    "kaggle-1": "0f3ee536455cebab5985f25aa3f4d72003ff87c9c1c1d3a64d7a5f01ce225b37"
+  },
+  "physical_nodes": 2,
+  "orders_per_node": 2,
+  "reset_seeds": [
+    3001,
+    3002,
+    3003
+  ],
+  "arms": {
+    "B0": {
+      "gross_gpu_wh": 0.27956281899517216,
+      "reset_excluded_gpu_wh": 0.25218641041127043,
+      "joint_sustained_gpu_wh": 0.029767124,
+      "final_accuracy": 0.7171921133995056,
+      "final_loss": 0.8157035907109579,
+      "local_updates": 1000,
+      "exact_pair_repeat_fraction": 0.9423125
+    },
+    "B1": {
+      "gross_gpu_wh": 0.2595754183641104,
+      "reset_excluded_gpu_wh": 0.23887435595361503,
+      "joint_sustained_gpu_wh": 0.022963227,
+      "final_accuracy": 0.7170377870400747,
+      "final_loss": 0.8157098988691965,
+      "local_updates": 1000,
+      "exact_pair_repeat_fraction": 0.9423125
+    },
+    "B4": {
+      "gross_gpu_wh": 0.2585564106048564,
+      "reset_excluded_gpu_wh": 0.23794027724627875,
+      "joint_sustained_gpu_wh": 0.022667236,
+      "final_accuracy": 0.717511773109436,
+      "final_loss": 0.8140168190002441,
+      "local_updates": 1000,
+      "exact_pair_repeat_fraction": 0.9423125
+    },
+    "share2": {
+      "gross_gpu_wh": 0.16777009635048074,
+      "reset_excluded_gpu_wh": 0.14682529719009726,
+      "joint_sustained_gpu_wh": 0.020861396,
+      "final_accuracy": 0.7152263621489207,
+      "final_loss": 0.6704436937967936,
+      "local_updates": 512,
+      "exact_pair_repeat_fraction": 0.8961385091145834
+    },
+    "share3": {
+      "gross_gpu_wh": 0.12795907737662937,
+      "reset_excluded_gpu_wh": 0.10757541899761108,
+      "joint_sustained_gpu_wh": 0.017363232,
+      "final_accuracy": 0.7229277392228445,
+      "final_loss": 0.6519978642463684,
+      "local_updates": 350,
+      "exact_pair_repeat_fraction": 0.8580580357142857
+    },
+    "shuffle2": {
+      "gross_gpu_wh": 0.1668449011630483,
+      "reset_excluded_gpu_wh": 0.14534438500833344,
+      "joint_sustained_gpu_wh": 0.020995912999999998,
+      "final_accuracy": 0.7161779999732971,
+      "final_loss": 0.6698461969693502,
+      "local_updates": 512,
+      "exact_pair_repeat_fraction": 0.8961385091145834
+    },
+    "shuffle3": {
+      "gross_gpu_wh": 0.1414830278662794,
+      "reset_excluded_gpu_wh": 0.12039525354785921,
+      "joint_sustained_gpu_wh": 0.017229095,
+      "final_accuracy": 0.7233135004838308,
+      "final_loss": 0.6519003709157308,
+      "local_updates": 350,
+      "exact_pair_repeat_fraction": 0.8580580357142857
+    },
+    "skip2": {
+      "gross_gpu_wh": 0.1625822041114977,
+      "reset_excluded_gpu_wh": 0.1413678228602543,
+      "joint_sustained_gpu_wh": 0.01996831,
+      "final_accuracy": 0.715329239765803,
+      "final_loss": 0.6697710057099661,
+      "local_updates": 512,
+      "exact_pair_repeat_fraction": 0.8961385091145834
+    },
+    "skip3": {
+      "gross_gpu_wh": 0.12840541238109693,
+      "reset_excluded_gpu_wh": 0.1077752282943425,
+      "joint_sustained_gpu_wh": 0.013760937,
+      "final_accuracy": 0.7230306069056193,
+      "final_loss": 0.652017205953598,
+      "local_updates": 350,
+      "exact_pair_repeat_fraction": 0.8580580357142857
+    }
+  },
+  "node_arm_order_cycles": 108,
+  "comparisons_pct": {
+    "share3_vs_B0": {
+      "gross_gpu_wh": 54.22886425435597,
+      "reset_excluded_gpu_wh": 57.3428961448894,
+      "joint_sustained_gpu_wh": 41.66976964250897
+    },
+    "skip3_vs_B0": {
+      "gross_gpu_wh": 54.069209617136394,
+      "reset_excluded_gpu_wh": 57.26366535033327,
+      "joint_sustained_gpu_wh": 53.77135863041387
+    },
+    "share3_vs_skip3": {
+      "gross_gpu_wh": 0.3475982796915633,
+      "reset_excluded_gpu_wh": 0.18539445463824356,
+      "joint_sustained_gpu_wh": -26.17768688280455
+    },
+    "share3_vs_shuffle3": {
+      "gross_gpu_wh": 9.558708697153406,
+      "reset_excluded_gpu_wh": 10.64812288895759,
+      "joint_sustained_gpu_wh": -0.7785493085968875
+    }
+  }
+}
