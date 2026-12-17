@@ -1,0 +1,27 @@
+{
+  "source_notebook": "CIaaS_Test4_A_Replication_Triplets.ipynb",
+  "source_url": "https://colab.research.google.com/drive/1eL34oYlIRAg5elCjrT0fC1g-IeDVdJgl",
+  "source_notebook_sha256": "8b3df82a27a12f9e4d2f7e9c9c361c0db8e5f40ed17902709fb29ce908e84d47",
+  "cell_index": 15,
+  "cell_id": "WFqOyraCktKq",
+  "extraction": "Exact POOL4/RATIO4 stdout lines only",
+  "stdout_lines": [
+    "POOL4 B0 [0.029767124, 0.279562819, 0.25218641] 71.7192 0.8157",
+    "POOL4 B1 [0.022963227, 0.259575418, 0.238874356] 71.7038 0.81571",
+    "POOL4 B4 [0.022667236, 0.258556411, 0.237940277] 71.7512 0.81402",
+    "POOL4 share2 [0.020861396, 0.167770096, 0.146825297] 71.5226 0.67044",
+    "POOL4 share3 [0.017363232, 0.127959077, 0.107575419] 72.2928 0.652",
+    "POOL4 shuffle2 [0.020995913, 0.166844901, 0.145344385] 71.6178 0.66985",
+    "POOL4 shuffle3 [0.017229095, 0.141483028, 0.120395254] 72.3314 0.6519",
+    "POOL4 skip2 [0.01996831, 0.162582204, 0.141367823] 71.5329 0.66977",
+    "POOL4 skip3 [0.013760937, 0.128405412, 0.107775228] 72.3031 0.65202",
+    "RATIO4 share3 B0 [41.67, 54.229, 57.343]",
+    "RATIO4 share3 B1 [24.387, 50.704, 54.966]",
+    "RATIO4 share3 skip3 [-26.178, 0.348, 0.185]",
+    "RATIO4 share3 shuffle3 [-0.779, 9.559, 10.648]",
+    "RATIO4 skip3 B0 [53.771, 54.069, 57.264]",
+    "RATIO4 share2 B0 [29.918, 39.988, 41.779]",
+    "RATIO4 share2 skip2 [-4.473, -3.191, -3.86]",
+    "RATIO4 share3 B4 [23.399, 50.51, 54.789]"
+  ]
+}
